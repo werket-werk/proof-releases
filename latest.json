@@ -1,15 +1,15 @@
 {
-  "version": "0.8.6-beta.1",
-  "notes": "Proof v0.8.6-beta.1 beta",
-  "pub_date": "2026-08-03T09:06:10Z",
+  "version": "0.9.0",
+  "notes": "Proof 0.9.0 stable release for beta-opted users. This restores beta-channel users to the current stable updater path.",
+  "pub_date": "2026-09-12T14:40:33Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUHdsRElCUm5MQkFHUXV1RGhNamtmVE5jQktEL0dXeWpvWHAwN0NPS2w4WkJMSlhDVE5oQmRETzhnZ0IvSmVNeERVNGdOMWMvR3lDYkk0MEh0Ylh2MWlBdHNqN05ObGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NzQ3OTE3CWZpbGU6UHJvb2YuYXBwLnRhci5negprUVBSWDhzZDhGZFlHcVdONDZyaHRraVpucldHRk5uMXgrcTBPSllyRkhPOWxnbHVVb21lVHk0UTVWbStrZ2FsQVJxR0NaQVV0eTBtd2FYeDVwa3RCUT09Cg==",
-      "url": "https://github.com/werket-werk/proof-releases/releases/download/v0.8.6-beta.1/Proof.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUHdsRElCUm5MQk1wZHZQQTJ6ZGRBR1Z2L3J2ZFVpdFlvUHJvQ1BpcElxRVc2YXNqRHBSbFp4MmJtditIaFJIZXZ6OFBWS1pGbFlFY0I3c2FsRFZ6ZE13dTZHSklidUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5MjIzMDcyCWZpbGU6UHJvb2YuYXBwLnRhci5negpaOVpXWkNCVmJlay8yRkN4aGJzY0hNRS9SSUlJTGZNYU0zQkVTRDZOTmF0QmErcVdjSmtGQnMxUGtRNklzUXU4eWZNQ01VTGhUNDdEaCt4QlpYaklBUT09Cg==",
+      "url": "https://github.com/werket-werk/proof-releases/releases/download/v0.9.0/Proof.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUHdsRElCUm5MQkFHUXV1RGhNamtmVE5jQktEL0dXeWpvWHAwN0NPS2w4WkJMSlhDVE5oQmRETzhnZ0IvSmVNeERVNGdOMWMvR3lDYkk0MEh0Ylh2MWlBdHNqN05ObGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NzQ3OTE3CWZpbGU6UHJvb2YuYXBwLnRhci5negprUVBSWDhzZDhGZFlHcVdONDZyaHRraVpucldHRk5uMXgrcTBPSllyRkhPOWxnbHVVb21lVHk0UTVWbStrZ2FsQVJxR0NaQVV0eTBtd2FYeDVwa3RCUT09Cg==",
-      "url": "https://github.com/werket-werk/proof-releases/releases/download/v0.8.6-beta.1/Proof.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUHdsRElCUm5MQk1wZHZQQTJ6ZGRBR1Z2L3J2ZFVpdFlvUHJvQ1BpcElxRVc2YXNqRHBSbFp4MmJtditIaFJIZXZ6OFBWS1pGbFlFY0I3c2FsRFZ6ZE13dTZHSklidUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5MjIzMDcyCWZpbGU6UHJvb2YuYXBwLnRhci5negpaOVpXWkNCVmJlay8yRkN4aGJzY0hNRS9SSUlJTGZNYU0zQkVTRDZOTmF0QmErcVdjSmtGQnMxUGtRNklzUXU4eWZNQ01VTGhUNDdEaCt4QlpYaklBUT09Cg==",
+      "url": "https://github.com/werket-werk/proof-releases/releases/download/v0.9.0/Proof.app.tar.gz"
     }
   }
 }
